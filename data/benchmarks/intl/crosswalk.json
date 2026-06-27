@@ -1,0 +1,58 @@
+{
+  "_note": "Maps each national statistics agency's raw demographic categories onto the US Core race/ethnicity scheme used across UC7. Consumed by the live-fetch path in intl_benchmark.py to harmonize API responses; the bundled offline snapshots are already harmonized. This mapping is approximate and lossy by nature: race/ethnicity concepts are not commensurable across countries.",
+  "us_core_race": [
+    "White",
+    "Black or African American",
+    "Asian",
+    "American Indian or Alaska Native",
+    "Native Hawaiian or Pacific Islander",
+    "Two or More Races",
+    "Other"
+  ],
+  "us_core_ethnicity": ["Hispanic or Latino", "Not Hispanic or Latino"],
+  "Canada": {
+    "_agency": "Statistics Canada (StatCan) visible-minority + Aboriginal identity",
+    "race": {
+      "Not a visible minority": "White",
+      "Black": "Black or African American",
+      "South Asian": "Asian",
+      "Chinese": "Asian",
+      "Filipino": "Asian",
+      "Southeast Asian": "Asian",
+      "West Asian": "Asian",
+      "Korean": "Asian",
+      "Japanese": "Asian",
+      "Arab": "Other",
+      "Aboriginal identity": "American Indian or Alaska Native",
+      "Multiple visible minorities": "Two or More Races",
+      "Latin American": "Other"
+    },
+    "ethnicity": { "Latin American": "Hispanic or Latino", "_default": "Not Hispanic or Latino" }
+  },
+  "Netherlands": {
+    "_agency": "Statistics Netherlands (CBS) migration background",
+    "race": {
+      "Dutch background": "White",
+      "Western migration background": "White",
+      "Surinamese": "Black or African American",
+      "Antillean/Aruban": "Black or African American",
+      "African (other)": "Black or African American",
+      "Turkish": "Asian",
+      "Moroccan": "Other",
+      "Indonesian": "Asian",
+      "Other non-Western": "Other"
+    },
+    "ethnicity": { "_default": "Not Hispanic or Latino" }
+  },
+  "United Kingdom": {
+    "_agency": "UK Office for National Statistics (ONS) ethnic group",
+    "race": {
+      "White": "White",
+      "Asian, Asian British or Asian Welsh": "Asian",
+      "Black, Black British, Black Welsh, Caribbean or African": "Black or African American",
+      "Mixed or Multiple ethnic groups": "Two or More Races",
+      "Other ethnic group": "Other"
+    },
+    "ethnicity": { "_default": "Not Hispanic or Latino" }
+  }
+}

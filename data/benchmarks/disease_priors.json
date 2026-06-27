@@ -1,0 +1,44 @@
+{
+  "_source": "Per-indication epidemiology approximations from published literature and disease foundations.",
+  "_note": "Proportions of the DISEASE-AFFECTED adult population. Only dimensions present here override US Census; omitted dimensions fall back to census. age_band keys match us_census.json (18-29, 30-44, 45-59, 60-74, 75+). sex keys: male/female.",
+  "diseases": {
+    "Parkinson disease": {
+      "_source": "Parkinson's Foundation; Parkinson's Disease Foundation prevalence estimates; ~1.5x male predominance; onset typically 60+.",
+      "sex": {"male": 0.60, "female": 0.40},
+      "age_band": {"18-29": 0.01, "30-44": 0.03, "45-59": 0.14, "60-74": 0.45, "75+": 0.37}
+    },
+    "Multiple sclerosis": {
+      "_source": "National MS Society; ~3:1 female predominance; onset peaks 20-50.",
+      "sex": {"male": 0.25, "female": 0.75},
+      "age_band": {"18-29": 0.15, "30-44": 0.38, "45-59": 0.30, "60-74": 0.13, "75+": 0.04}
+    },
+    "Alzheimer disease": {
+      "_source": "Alzheimer's Association 2023 Facts & Figures; ~2:3 male:female; onset predominantly 65+.",
+      "sex": {"male": 0.38, "female": 0.62},
+      "age_band": {"18-29": 0.00, "30-44": 0.01, "45-59": 0.05, "60-74": 0.28, "75+": 0.66}
+    },
+    "Type 2 diabetes": {
+      "_source": "CDC National Diabetes Statistics Report 2022; roughly equal sex split; rises sharply after 45.",
+      "age_band": {"18-29": 0.04, "30-44": 0.11, "45-59": 0.26, "60-74": 0.35, "75+": 0.24}
+    },
+    "Breast cancer": {
+      "_source": "SEER Cancer Statistics; >99% female; median age at diagnosis ~62.",
+      "sex": {"male": 0.01, "female": 0.99},
+      "age_band": {"18-29": 0.01, "30-44": 0.07, "45-59": 0.26, "60-74": 0.38, "75+": 0.28}
+    },
+    "Rheumatoid arthritis": {
+      "_source": "ACR epidemiology data; ~3:1 female predominance; onset broad but peaks 40-60.",
+      "sex": {"male": 0.25, "female": 0.75},
+      "age_band": {"18-29": 0.05, "30-44": 0.16, "45-59": 0.33, "60-74": 0.31, "75+": 0.15}
+    },
+    "Epilepsy": {
+      "_source": "CDC Epilepsy Data & Statistics; roughly equal sex split; bimodal — youth and older adults.",
+      "age_band": {"18-29": 0.22, "30-44": 0.20, "45-59": 0.19, "60-74": 0.22, "75+": 0.17}
+    },
+    "Major depressive disorder": {
+      "_source": "NIMH Major Depression prevalence; ~2:1 female predominance; peaks 18-44.",
+      "sex": {"male": 0.35, "female": 0.65},
+      "age_band": {"18-29": 0.30, "30-44": 0.28, "45-59": 0.22, "60-74": 0.13, "75+": 0.07}
+    }
+  }
+}

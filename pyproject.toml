@@ -1,0 +1,24 @@
+[project]
+name = "uc7-patient-recruitment"
+version = "0.1.0"
+description = "Patient recruitment and diversity optimization — UCB AI Use Case 7"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.35.0",
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "scikit-learn>=1.4.0",
+    "requests>=2.31.0",
+    "python-dotenv>=1.0.0",
+    "anthropic>=0.28.0",
+    "openai>=1.30.0",
+    "google-generativeai>=0.7.0",
+    "groq>=0.9.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["recruit"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

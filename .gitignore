@@ -1,0 +1,13 @@
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.uv/
+data/trials_*.json
+data/synthea/
+*.egg-info/
+dist/
+.DS_Store

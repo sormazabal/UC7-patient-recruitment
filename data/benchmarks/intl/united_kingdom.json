@@ -1,0 +1,16 @@
+{
+  "_source": "UK Office for National Statistics, Census 2021 (England & Wales) ethnic group (approximate). Crosswalked to the US Core race scheme; see crosswalk.json.",
+  "_note": "APPROXIMATE and LOSSY. ONS ethnic-group categories (White, Asian/Asian British, Black/Black British, Mixed, Other) are mapped onto US Core race: 'Mixed' -> 'Two or More Races'. The UK has no Hispanic-origin question; a small fixed proxy is used. England & Wales figures stand in for the whole UK. SEX and AGE_BAND use a generic split pending finer ONS tables.",
+  "_default_sex": { "female": 0.510, "male": 0.490 },
+  "_default_age_band": { "18-29": 0.170, "30-44": 0.200, "45-59": 0.200, "60-74": 0.175, "75+": 0.085 },
+  "national": {
+    "race": { "White": 0.817, "Black or African American": 0.040, "Asian": 0.093, "American Indian or Alaska Native": 0.000, "Native Hawaiian or Pacific Islander": 0.000, "Two or More Races": 0.029, "Other": 0.021 },
+    "ethnicity": { "Hispanic or Latino": 0.010, "Not Hispanic or Latino": 0.990 }
+  },
+  "states": {
+    "United Kingdom": { "race": { "White": 0.817, "Black or African American": 0.040, "Asian": 0.093, "American Indian or Alaska Native": 0.000, "Native Hawaiian or Pacific Islander": 0.000, "Two or More Races": 0.029, "Other": 0.021 }, "ethnicity": { "Hispanic or Latino": 0.010, "Not Hispanic or Latino": 0.990 } },
+    "England":        { "race": { "White": 0.810, "Black or African American": 0.042, "Asian": 0.097, "American Indian or Alaska Native": 0.000, "Native Hawaiian or Pacific Islander": 0.000, "Two or More Races": 0.030, "Other": 0.021 }, "ethnicity": { "Hispanic or Latino": 0.010, "Not Hispanic or Latino": 0.990 } },
+    "Scotland":       { "race": { "White": 0.930, "Black or African American": 0.010, "Asian": 0.040, "American Indian or Alaska Native": 0.000, "Native Hawaiian or Pacific Islander": 0.000, "Two or More Races": 0.012, "Other": 0.008 }, "ethnicity": { "Hispanic or Latino": 0.008, "Not Hispanic or Latino": 0.992 } },
+    "Wales":          { "race": { "White": 0.938, "Black or African American": 0.009, "Asian": 0.028, "American Indian or Alaska Native": 0.000, "Native Hawaiian or Pacific Islander": 0.000, "Two or More Races": 0.017, "Other": 0.008 }, "ethnicity": { "Hispanic or Latino": 0.007, "Not Hispanic or Latino": 0.993 } }
+  }
+}

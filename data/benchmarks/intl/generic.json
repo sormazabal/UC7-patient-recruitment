@@ -1,0 +1,11 @@
+{
+  "_source": "Coarse rest-of-world fallback (approximate, UN-style global population shares). Used for any country without a dedicated benchmark so its sites are projected rather than excluded.",
+  "_note": "VERY APPROXIMATE. A single global-ish distribution is not representative of any specific country; it exists only to avoid silently dropping non-US, non-Canada/NL/UK geographies. Treat the resulting gap as indicative, not precise. Replace with a real per-country benchmark when that country becomes material to recruitment.",
+  "_default_sex": { "female": 0.504, "male": 0.496 },
+  "_default_age_band": { "18-29": 0.220, "30-44": 0.230, "45-59": 0.190, "60-74": 0.130, "75+": 0.050 },
+  "national": {
+    "race": { "White": 0.160, "Black or African American": 0.160, "Asian": 0.560, "American Indian or Alaska Native": 0.010, "Native Hawaiian or Pacific Islander": 0.005, "Two or More Races": 0.020, "Other": 0.085 },
+    "ethnicity": { "Hispanic or Latino": 0.080, "Not Hispanic or Latino": 0.920 }
+  },
+  "states": {}
+}
